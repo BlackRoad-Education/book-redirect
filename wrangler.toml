@@ -1,0 +1,8 @@
+name = "blackroad-book"
+main = "src/worker.js"
+compatibility_date = "2024-09-01"
+workers_dev = false
+
+routes = [
+  { pattern = "book.blackroad.io/*", zone_name = "blackroad.io" }
+]
